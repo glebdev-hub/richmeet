@@ -44,8 +44,10 @@ Up to 20 glossary entries in the free version (both tables together), unlimited 
 - **Prompter:** RichMeet suggests three short replies in the other person's language, with a translation, based on the last lines of the conversation and your project notes. Click to copy, or type your own answer and get it translated.
 - **Works with any call app:** Zoom, Microsoft Teams, Google Meet, Slack, Webex, FaceTime, Telegram, WhatsApp, Signal, Discord and many more, plus calls in any browser. RichMeet notices when a call starts and ends.
 - **Mute your mic for RichMeet with ⌃⌥M** from any app: your side stops being recorded and translated, the other side keeps going. Visible in the menu bar and on the recording badge.
-- **Join and record in one click:** a minute before a Calendar meeting RichMeet offers *Join & record*. It opens the Zoom, Meet or Teams link from the event, starts recording, and stops by itself a few seconds after the call ends.
+- **Join and record in one click:** a minute before a Calendar meeting RichMeet offers *Join & record*. It opens the Zoom, Meet, Teams or Telemost link from the event, starts recording, and stops by itself a few seconds after the call ends.
+- If you start talking while your mic is muted for RichMeet, it tells you.
 - No audio setup: RichMeet picks the right microphone itself and doesn't take over your AirPods.
+- **Always at hand:** right-click the Dock icon to record, to stop and get the summary, or to start live translation; ⌘R records from anywhere in the app, and a red dot on the Dock icon shows a recording is on. RichMeet can open at login.
 
 ## Private by design
 Speech recognition (Apple, on device), translation (Apple Translate or the built-in model) and summaries run on your Mac. No account, no analytics, no recordings sent anywhere. RichMeet listens to your Mac's audio, so it works the same with any call app or video, and nobody is added to the call. Calendar events are read on your Mac only, and only if you allow it. Cloud models (Claude, OpenAI, DeepSeek, Kimi) are optional and used only with your own API key.
@@ -145,8 +147,10 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 - **Суфлёр:** по последним репликам и материалам проекта RichMeet предлагает три коротких ответа на языке собеседника с переводом. Щелчок — скопировать; можно написать свой ответ и получить перевод.
 - **Любое приложение для звонков:** Zoom, Microsoft Teams, Google Meet, Slack, Webex, FaceTime, Telegram, WhatsApp, Signal, Discord, Телемост и многие другие, а также звонки в любом браузере. RichMeet сам замечает начало и конец звонка.
 - **Выключить свой микрофон для RichMeet — ⌃⌥M** из любого приложения: ваша речь перестаёт записываться и переводиться, собеседники — нет. Видно в строке меню и на плашке записи.
-- **Подключиться и записать одним нажатием:** за минуту до встречи из Календаря RichMeet предложит «Подключиться и записать». Откроется ссылка Zoom, Meet или Teams из события, начнётся запись, а через несколько секунд после конца звонка она остановится сама.
+- **Подключиться и записать одним нажатием:** за минуту до встречи из Календаря RichMeet предложит «Подключиться и записать». Откроется ссылка Zoom, Meet, Teams или Телемоста из события, начнётся запись, а через несколько секунд после конца звонка она остановится сама.
+- Если вы заговорили при выключенном для RichMeet микрофоне, он подскажет.
 - Без настроек звука: микрофон выбирается сам, AirPods не «перехватываются».
+- **Всегда под рукой:** правый щелчок по иконке в Dock — записать, остановить и получить конспект или включить живой перевод; ⌘R — запись из любого места приложения, красная точка на иконке показывает, что идёт запись. RichMeet может открываться при входе в систему.
 
 ### Приватность
 Распознавание речи (Apple, на устройстве), перевод (переводчик Apple или встроенная модель) и конспекты работают на вашем Mac. Без учётной записи, без аналитики, записи никуда не отправляются. RichMeet слушает звук Mac, поэтому одинаково работает с любым приложением для созвонов и с видео, и в звонок никто не добавляется. События Календаря читаются только на Mac и только с вашего разрешения. Облачные модели (Claude, OpenAI, DeepSeek, Kimi) — по желанию и только с вашим API-ключом.
