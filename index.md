@@ -17,9 +17,9 @@ table.rm-cmp td, table.rm-cmp th { text-align:center; } table.rm-cmp td:first-ch
 
 *[Русская версия ниже](#по-русски)*
 
-- **Live translation with no minute limits.** Free, in every language your Mac supports, with Auto mode for two-language calls.
+- **Live translation with no minute limits.** Free, in English, Russian and Thai plus the other languages your Mac supports, with Auto mode for two-language calls.
 - **Your names and terms, spelled right.** A glossary guides speech recognition itself, not just the text afterwards — and RichMeet already knows your name, the people from past meetings and today's Calendar event.
-- **Knows who said what.** Voices are separated and remembered, so the people you talk to are recognized again in the next meeting.
+- **Knows what to say next.** Prompter suggests three short replies in the other person's language, with a translation, so you can answer, not just understand.
 - **One app instead of three.** Translation, meeting minutes and an organizer. Audio is processed on your Mac — nothing joins the meeting.
 
 <div class="rm-shots">
@@ -41,23 +41,19 @@ Up to 20 glossary entries in the free version (both tables together), unlimited 
 
 ## During the call
 - **Live translation** in the app window or as **floating subtitles** over Zoom, Teams, Meet or any video. Subtitles scroll smoothly, like TV captions, without jumps.
-- **Reply coach:** RichMeet suggests three short replies in the other person's language, with a translation, based on the last lines of the conversation and your project notes. Click to copy, or type your own answer and get it translated.
+- **Prompter:** RichMeet suggests three short replies in the other person's language, with a translation, based on the last lines of the conversation and your project notes. Click to copy, or type your own answer and get it translated.
 - **Works with any call app:** Zoom, Microsoft Teams, Google Meet, Slack, Webex, FaceTime, Telegram, WhatsApp, Signal, Discord and many more, plus calls in any browser. RichMeet notices when a call starts and ends.
 - **Mute your mic for RichMeet with ⌃⌥M** from any app: your side stops being recorded and translated, the other side keeps going. Visible in the menu bar and on the recording badge.
+- **Join and record in one click:** a minute before a Calendar meeting RichMeet offers *Join & record*. It opens the Zoom, Meet or Teams link from the event, starts recording, and stops by itself a few seconds after the call ends.
 - No audio setup: RichMeet picks the right microphone itself and doesn't take over your AirPods.
 
-## Who said what
-- **Speaker separation** splits the conversation by voice, even when people talk over each other in quick back-and-forth.
-- **Voice memory:** name a speaker once, and RichMeet recognizes that voice in later meetings.
-- **"Who said this?"** — move a line, or all lines of that voice, to the right person, picking from the people RichMeet already knows.
-
 ## Private by design
-Speech recognition (Apple, on device), translation (Apple Translate or the built-in model), voice memory and summaries run on your Mac. No account, no analytics, no recordings sent anywhere. RichMeet listens to your Mac's audio, so it works the same with any call app or video, and nobody is added to the call. Calendar events are read on your Mac only, and only if you allow it. Cloud models (Claude, OpenAI, DeepSeek, Kimi) are optional and used only with your own API key.
+Speech recognition (Apple, on device), translation (Apple Translate or the built-in model) and summaries run on your Mac. No account, no analytics, no recordings sent anywhere. RichMeet listens to your Mac's audio, so it works the same with any call app or video, and nobody is added to the call. Calendar events are read on your Mac only, and only if you allow it. Cloud models (Claude, OpenAI, DeepSeek, Kimi) are optional and used only with your own API key.
 
 ## An organizer on top of your meetings
 - Summary with decisions, tasks, owners and deadlines.
 - Tasks across all meetings, overdue ones highlighted; daily, weekly and monthly reports.
-- Ask questions about all your meetings and your own documents — answers link to the source.
+- Ask questions about all your meetings and your own documents — each answer quotes the exact line and lets you replay that moment of the recording.
 - **Mac Calendar built in:** upcoming calls appear next to your recorded meetings (day, week, month), with *Join* and *Record*; a recording takes the event's name, and RichMeet reminds you a minute before a call.
 - Projects, search, notes, export to PDF, Word and Markdown.
 - Access for AI assistants (MCP): Claude and other assistants can read your meetings locally, read-only.
@@ -82,7 +78,6 @@ By category of product, as they usually work (individual products differ).
 <tr><td>No bot joins the call</td><td>✓</td><td>often a bot</td><td>✓</td><td>✓</td></tr>
 <tr><td>Free tier without minute limits</td><td>✓ live translation</td><td>monthly minutes</td><td>usually minutes</td><td>varies</td></tr>
 <tr><td>Glossary that guides speech recognition</td><td>✓ plus names from Calendar and past meetings</td><td>some</td><td>some</td><td>some</td></tr>
-<tr><td>Speakers remembered across meetings</td><td>✓ on your Mac</td><td>some, in the cloud</td><td>—</td><td>rarely</td></tr>
 </table>
 
 ## Free and Pro
@@ -94,10 +89,9 @@ By category of product, as they usually work (individual products differ).
 | Meeting summary | brief | decisions, tasks, deadlines |
 | Calendar (with Mac Calendar events) and search | ✓ | ✓ |
 | Glossary of names and terms, automatic name hints | up to 20 | unlimited |
-| Speaker separation and voice memory | ✓ | ✓ |
 | Mic mute hotkey ⌃⌥M | ✓ | ✓ |
 | Floating subtitles over any call or video | | ✓ |
-| Reply coach: suggested answers to the other person | | ✓ |
+| Prompter: suggested replies to the other person | | ✓ |
 | Tasks across meetings, reports for a day / week / month | | ✓ |
 | Ask across all meetings, knowledge base from your documents | | ✓ |
 | Export (PDF, Word, Markdown, email) | | ✓ |
@@ -124,9 +118,9 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 
 {% if site.appstore_url != "" %}<a class="rm-store" href="{{ site.appstore_url }}">Загрузить в Mac App Store</a>{% else %}<span class="rm-store soon">Скоро в Mac App Store</span>{% endif %}
 
-- **Живой перевод без лимита минут.** Бесплатно, на всех языках, которые поддерживает ваш Mac, режим «Авто» для разговора на двух языках.
+- **Живой перевод без лимита минут.** Бесплатно, на английском, русском и тайском, а также на других языках, которые поддерживает ваш Mac, режим «Авто» для разговора на двух языках.
 - **Имена и термины без ошибок.** Словарь подсказывает самому распознаванию, а не правит текст потом. А ваше имя, собеседников с прошлых встреч и событие из Календаря RichMeet знает и так.
-- **Понятно, кто что сказал.** Голоса разделяются и запоминаются: собеседники узнаются и на следующей встрече.
+- **Подскажет, что ответить.** Суфлёр предлагает три коротких ответа на языке собеседника с переводом: вы не только понимаете, но и отвечаете.
 - **Одно приложение вместо трёх.** Перевод, конспект и органайзер. Звук обрабатывается на Mac — во встречу никто не добавляется.
 
 <div class="rm-shots">
@@ -151,20 +145,16 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 - **Суфлёр:** по последним репликам и материалам проекта RichMeet предлагает три коротких ответа на языке собеседника с переводом. Щелчок — скопировать; можно написать свой ответ и получить перевод.
 - **Любое приложение для звонков:** Zoom, Microsoft Teams, Google Meet, Slack, Webex, FaceTime, Telegram, WhatsApp, Signal, Discord, Телемост и многие другие, а также звонки в любом браузере. RichMeet сам замечает начало и конец звонка.
 - **Выключить свой микрофон для RichMeet — ⌃⌥M** из любого приложения: ваша речь перестаёт записываться и переводиться, собеседники — нет. Видно в строке меню и на плашке записи.
+- **Подключиться и записать одним нажатием:** за минуту до встречи из Календаря RichMeet предложит «Подключиться и записать». Откроется ссылка Zoom, Meet или Teams из события, начнётся запись, а через несколько секунд после конца звонка она остановится сама.
 - Без настроек звука: микрофон выбирается сам, AirPods не «перехватываются».
 
-### Кто что сказал
-- **Разделение голосов** разводит реплики по людям, даже в быстром диалоге с перебиваниями.
-- **Память голосов:** назовите собеседника один раз — на следующих встречах RichMeet узнает его голос.
-- **«Кто это сказал?»** — перенесите реплику или все реплики этого голоса к нужному человеку, выбрав из тех, кого RichMeet уже знает.
-
 ### Приватность
-Распознавание речи (Apple, на устройстве), перевод (переводчик Apple или встроенная модель), память голосов и конспекты работают на вашем Mac. Без учётной записи, без аналитики, записи никуда не отправляются. RichMeet слушает звук Mac, поэтому одинаково работает с любым приложением для созвонов и с видео, и в звонок никто не добавляется. События Календаря читаются только на Mac и только с вашего разрешения. Облачные модели (Claude, OpenAI, DeepSeek, Kimi) — по желанию и только с вашим API-ключом.
+Распознавание речи (Apple, на устройстве), перевод (переводчик Apple или встроенная модель) и конспекты работают на вашем Mac. Без учётной записи, без аналитики, записи никуда не отправляются. RichMeet слушает звук Mac, поэтому одинаково работает с любым приложением для созвонов и с видео, и в звонок никто не добавляется. События Календаря читаются только на Mac и только с вашего разрешения. Облачные модели (Claude, OpenAI, DeepSeek, Kimi) — по желанию и только с вашим API-ключом.
 
 ### Органайзер поверх встреч
 - Конспект: решения, задачи, исполнители и сроки.
 - Сквозные задачи по всем встречам, просроченные подсвечены; отчёты за день, неделю и месяц.
-- Вопросы по всем встречам и вашим документам — со ссылками на источник.
+- Вопросы по всем встречам и вашим документам — в ответе цитата нужной фразы, и этот момент записи можно сразу прослушать.
 - **Календарь Mac внутри:** будущие созвоны видны рядом с записанными встречами (день, неделя, месяц), с кнопками «Подключиться» и «Записать»; запись получает название события, а за минуту до созвона RichMeet напомнит о нём.
 - Проекты, поиск, заметки, экспорт в PDF, Word и Markdown.
 - Доступ для ИИ-помощников (MCP): Claude и другие помощники читают ваши встречи локально, только чтение.
@@ -189,7 +179,6 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 <tr><td>Без бота в звонке</td><td>✓</td><td>часто бот</td><td>✓</td><td>✓</td></tr>
 <tr><td>Бесплатно без лимита минут</td><td>✓ живой перевод</td><td>минуты в месяц</td><td>обычно минуты</td><td>по-разному</td></tr>
 <tr><td>Словарь, который подсказывает распознаванию</td><td>✓ плюс имена из Календаря и прошлых встреч</td><td>у некоторых</td><td>у некоторых</td><td>у некоторых</td></tr>
-<tr><td>Собеседники узнаются от встречи к встрече</td><td>✓ на вашем Mac</td><td>у некоторых, в облаке</td><td>—</td><td>редко</td></tr>
 </table>
 
 ### Бесплатно и Pro
@@ -201,7 +190,6 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 | Конспект встречи | краткий итог | решения, задачи, сроки |
 | Календарь (с событиями Календаря Mac) и поиск | ✓ | ✓ |
 | Словарь имён и терминов, автоматические подсказки имён | до 20 | без ограничений |
-| Разделение и память голосов | ✓ | ✓ |
 | Горячая клавиша микрофона ⌃⌥M | ✓ | ✓ |
 | Плавающие субтитры поверх любого созвона и видео | | ✓ |
 | Суфлёр: варианты ответа собеседнику | | ✓ |
