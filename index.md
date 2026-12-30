@@ -87,24 +87,23 @@ By category of product, as they usually work (individual products differ).
 | | Free | Pro |
 |---|:---:|:---:|
 | Live translation in the app window — all languages, no limits | ✓ | ✓ |
-| Meeting recording and transcription | last 3 meetings visible | full archive |
-| Meeting summary | brief | decisions, tasks, deadlines |
+| Meeting recording, transcription and the whole archive | ✓ | ✓ |
 | Calendar (with Mac Calendar events) and search | ✓ | ✓ |
+| Full summary: decisions, tasks, owners, deadlines | first 10 meetings, then a brief summary | every meeting |
+| Ask across all your meetings | 10 questions to try | unlimited |
 | Glossary of names and terms, automatic name hints | up to 20 | unlimited |
 | Mic mute hotkey ⌃⌥M | ✓ | ✓ |
 | Floating subtitles over any call or video | | ✓ |
 | Prompter: suggested replies to the other person | | ✓ |
 | Tasks across meetings, reports for a day / week / month | | ✓ |
-| Ask across all meetings, knowledge base from your documents | | ✓ |
+| Knowledge base from your documents | | ✓ |
 | Export (PDF, Word, Markdown, email) | | ✓ |
 | Access for AI assistants (MCP) | | ✓ |
 | Whisper cross-check of live transcription | | ✓ |
 | Model choice: accurate Whisper, Gemma E4B, LM Studio, cloud with your key | | ✓ |
 | Automatic call recording, custom hotkeys, statistics | | ✓ |
 
-**Pro:** a 14-day free trial (no subscription, no card), then **$59.99 once** (Pro for life) or **$4.99 / month** or **$39.99 / year**. Older meetings above the free limit are kept, not deleted, and open again with Pro. Prices may vary by country; the App Store shows the final price. Subscriptions renew automatically until cancelled in your App Store account settings.
-
-<img src="screenshots/en/08-pro.jpg" alt="RichMeet Pro" style="width:100%;border-radius:8px;border:1px solid #E5E5EA">
+**Pro:** a 14-day free trial (no subscription, no card), then **$59.99 once** (Pro for life) or **$4.99 / month** or **$39.99 / year**. Meetings recorded during the trial and recordings shorter than 5 minutes don't count toward the 10 full summaries. Full summaries you already have stay forever, and with Pro you can make a full summary for older meetings too. Prices may vary by country; the App Store shows the final price. Subscriptions renew automatically until cancelled in your App Store account settings.
 
 ## Requirements
 Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation and summaries are downloaded on first use (about 3 GB); the accurate Whisper model is an optional extra download.
@@ -190,24 +189,23 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 | | Бесплатно | Pro |
 |---|:---:|:---:|
 | Живой перевод в окне — все языки, без ограничений | ✓ | ✓ |
-| Запись и расшифровка встреч | видны последние 3 | весь архив |
-| Конспект встречи | краткий итог | решения, задачи, сроки |
+| Запись, расшифровка и весь архив встреч | ✓ | ✓ |
 | Календарь (с событиями Календаря Mac) и поиск | ✓ | ✓ |
+| Полный конспект: решения, задачи, исполнители, сроки | первые 10 встреч, дальше краткий итог | все встречи |
+| «Спросить» по всем встречам | 10 вопросов на пробу | без ограничений |
 | Словарь имён и терминов, автоматические подсказки имён | до 20 | без ограничений |
 | Горячая клавиша микрофона ⌃⌥M | ✓ | ✓ |
 | Плавающие субтитры поверх любого созвона и видео | | ✓ |
 | Суфлёр: варианты ответа собеседнику | | ✓ |
 | Сквозные задачи, отчёты за день / неделю / месяц | | ✓ |
-| «Спросить» по всем встречам, база знаний из документов | | ✓ |
+| База знаний из ваших документов | | ✓ |
 | Экспорт (PDF, Word, Markdown, почта) | | ✓ |
 | Доступ для ИИ-помощников (MCP) | | ✓ |
 | Сверка Whisper с живым распознаванием | | ✓ |
 | Выбор модели: точный Whisper, Gemma E4B, LM Studio, облако по вашему ключу | | ✓ |
 | Автозапись звонков, свои горячие клавиши, статистика | | ✓ |
 
-**Pro:** пробный период 14 дней бесплатно (без подписки и без карты), затем **$59.99 один раз** (Pro навсегда), **$4.99 в месяц** или **$39.99 в год**. Встречи сверх бесплатного лимита не удаляются и снова открываются с Pro. Цены в разных странах могут отличаться, окончательную цену показывает App Store. Подписка продлевается автоматически, пока её не отменят в настройках учётной записи App Store.
-
-<img src="screenshots/ru/08-pro.jpg" alt="RichMeet Pro" style="width:100%;border-radius:8px;border:1px solid #E5E5EA">
+**Pro:** пробный период 14 дней бесплатно (без подписки и без карты), затем **$59.99 один раз** (Pro навсегда), **$4.99 в месяц** или **$39.99 в год**. Встречи, записанные в пробный период, и записи короче 5 минут в 10 полных конспектов не считаются. Готовые полные конспекты остаются навсегда, а с Pro полный конспект можно сделать и для старых встреч. Цены в разных странах могут отличаться, окончательную цену показывает App Store. Подписка продлевается автоматически, пока её не отменят в настройках учётной записи App Store.
 
 ### Требования
 Mac на Apple silicon (M1 и новее), macOS 26 или новее. Модели для перевода и конспектов скачиваются при первом использовании (около 3 ГБ); точная модель Whisper — по желанию, отдельной загрузкой.
