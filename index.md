@@ -9,23 +9,25 @@ title: RichMeet
 table.rm-cmp td, table.rm-cmp th { text-align:center; } table.rm-cmp td:first-child, table.rm-cmp th:first-child { text-align:left; }
 </style>
 
-# RichMeet
+# RichMeet: Private Work Memory
 
-**Live translation of your calls, plus summaries and tasks for every meeting — in one app, on your Mac, with no bot in the call.**
+**Your work, remembered. Privately.** Every meeting becomes notes, tasks and answers, with live translation for calls in another language. All on your Mac, with no bot in the call.
 
 {% if site.appstore_url != "" %}<a class="rm-store" href="{{ site.appstore_url }}">Download on the Mac App Store</a>{% else %}<span class="rm-store soon">Coming soon to the Mac App Store</span>{% endif %}
 
 *[Русская версия ниже](#по-русски)*
 
-- **Live translation with no minute limits.** Free, in English, Russian and Thai plus the other languages your Mac supports, with Auto mode for two-language calls.
+- **Ask anything about your meetings.** Answers quote the exact phrase and link to the meeting or document it came from.
+- **Every promise, tracked.** Decisions, tasks, owners and deadlines from all your meetings in one list, overdue ones highlighted, plus daily, weekly and monthly reports.
+- **Nothing leaves your Mac. Not even the AI.** Speech recognition, summaries and translation run on your Mac. No account, no cloud, no bot in the call.
+- **Understand any call, live.** Live translation with no minute limits, free, in English, Russian and Thai plus the other languages your Mac supports, with Auto mode for two-language calls.
 - **Your names and terms, spelled right.** A glossary guides speech recognition itself, not just the text afterwards — and RichMeet already knows your name, the people from past meetings and today's Calendar event.
 - **Knows what to say next.** Prompter suggests three short replies in the other person's language, with a translation, so you can answer, not just understand.
-- **One app instead of three.** Translation, meeting minutes and an organizer. Audio is processed on your Mac — nothing joins the meeting.
 
 <div class="rm-shots">
-<img src="screenshots/en/01-live-translation.jpg" alt="Live translation">
-<img src="screenshots/en/02-summary-tasks.jpg" alt="Meeting summary with tasks">
-<img src="screenshots/en/03-glossary.jpg" alt="Glossary of names and terms">
+<img src="screenshots/en/01-ask.jpg" alt="Ask across meetings">
+<img src="screenshots/en/02-tasks-reports.jpg" alt="Tasks and weekly report">
+<img src="screenshots/en/03-private-summary.jpg" alt="Meeting summary made on your Mac">
 </div>
 
 ## Glossary for names and terms
@@ -62,9 +64,9 @@ Speech recognition (Apple, on device), translation (Apple Translate or the built
 
 <div class="rm-shots">
 <img src="screenshots/en/04-subtitles-over-call.jpg" alt="Floating subtitles over a call">
-<img src="screenshots/en/05-reports.jpg" alt="Weekly report">
-<img src="screenshots/en/06-ask.jpg" alt="Ask across meetings">
-<img src="screenshots/en/07-calendar.jpg" alt="Calendar">
+<img src="screenshots/en/05-prompter.jpg" alt="Prompter">
+<img src="screenshots/en/06-calendar.jpg" alt="Calendar">
+<img src="screenshots/en/07-glossary.jpg" alt="Glossary of names and terms">
 </div>
 
 ## How it compares
@@ -115,19 +117,21 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 
 ## По-русски
 
-**Живой перевод созвонов, а после — конспект и задачи по каждой встрече. В одном приложении, на вашем Mac, без бота в звонке.**
+**RichMeet: Рабочая память.** Ваша работа, запомненная приватно. Каждая встреча превращается в конспект, задачи и ответы, а созвоны на другом языке переводятся вживую. Всё на вашем Mac, без бота в звонке.
 
 {% if site.appstore_url != "" %}<a class="rm-store" href="{{ site.appstore_url }}">Загрузить в Mac App Store</a>{% else %}<span class="rm-store soon">Скоро в Mac App Store</span>{% endif %}
 
-- **Живой перевод без лимита минут.** Бесплатно, на английском, русском и тайском, а также на других языках, которые поддерживает ваш Mac, режим «Авто» для разговора на двух языках.
+- **Спросите что угодно о своих встречах.** В ответе точная цитата и ссылка на встречу или документ, откуда она взята.
+- **Ни одно обещание не потеряется.** Решения, задачи, исполнители и сроки из всех встреч в одном списке, просроченные подсвечены, плюс отчёты за день, неделю и месяц.
+- **Ничего не покидает ваш Mac. Даже ИИ.** Распознавание речи, конспекты и перевод работают на вашем Mac. Без учётной записи, без облака, без бота в звонке.
+- **Понимайте любой созвон вживую.** Живой перевод без лимита минут, бесплатно, на английском, русском и тайском, а также на других языках, которые поддерживает ваш Mac, режим «Авто» для разговора на двух языках.
 - **Имена и термины без ошибок.** Словарь подсказывает самому распознаванию, а не правит текст потом. А ваше имя, собеседников с прошлых встреч и событие из Календаря RichMeet знает и так.
 - **Подскажет, что ответить.** Суфлёр предлагает три коротких ответа на языке собеседника с переводом: вы не только понимаете, но и отвечаете.
-- **Одно приложение вместо трёх.** Перевод, конспект и органайзер. Звук обрабатывается на Mac — во встречу никто не добавляется.
 
 <div class="rm-shots">
-<img src="screenshots/ru/01-live-translation.jpg" alt="Живой перевод">
-<img src="screenshots/ru/02-summary-tasks.jpg" alt="Конспект встречи с задачами">
-<img src="screenshots/ru/03-glossary.jpg" alt="Словарь имён и терминов">
+<img src="screenshots/ru/01-ask.jpg" alt="Вопросы по встречам">
+<img src="screenshots/ru/02-tasks-reports.jpg" alt="Задачи и отчёт за неделю">
+<img src="screenshots/ru/03-private-summary.jpg" alt="Конспект встречи на вашем Mac">
 </div>
 
 ### Словарь имён и терминов
@@ -164,9 +168,9 @@ Mac with Apple silicon (M1 or later), macOS 26 or later. Models for translation 
 
 <div class="rm-shots">
 <img src="screenshots/ru/04-subtitles-over-call.jpg" alt="Плавающие субтитры поверх созвона">
-<img src="screenshots/ru/05-reports.jpg" alt="Отчёт за неделю">
-<img src="screenshots/ru/06-ask.jpg" alt="Вопросы по встречам">
-<img src="screenshots/ru/07-calendar.jpg" alt="Календарь">
+<img src="screenshots/ru/05-prompter.jpg" alt="Суфлёр">
+<img src="screenshots/ru/06-calendar.jpg" alt="Календарь">
+<img src="screenshots/ru/07-glossary.jpg" alt="Словарь имён и терминов">
 </div>
 
 ### Сравнение
