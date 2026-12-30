@@ -1,18 +1,18 @@
 # Конфиденциальность RichMeet
 
-Актуальная версия: https://glebdev-hub.github.io/richmeet/PRIVACY · Версия от 24 ноября 2026 г. (для RichMeet из Mac App Store)
+Актуальная версия: https://glebdev-hub.github.io/richmeet/PRIVACY · Версия от 30 декабря 2026 г. (для RichMeet из Mac App Store)
 
 Коротко: всё, что вы говорите и слушаете, остаётся на вашем Mac. Разработчик не собирает никаких данных.
 
 **Что обрабатывается и где**
 - Звук микрофона и компьютера распознаётся системными средствами macOS (SpeechAnalyzer) на устройстве.
 - Перевод выполняет системный переводчик Apple (на устройстве) или встроенная языковая модель (llama.cpp внутри приложения), которая работает на этом Mac.
-- Точная расшифровка (Whisper), конспекты, отчёты, ответы на вопросы и поиск по базе знаний делаются локально.
+- Точная расшифровка (модели GigaAM, Parakeet и Whisper, в зависимости от языка), конспекты, отчёты, ответы на вопросы и поиск по базе знаний делаются локально.
 - Календарь macOS (только если вы разрешите доступ): RichMeet читает события на этом Mac, чтобы показывать будущие созвоны среди встреч, называть запись по событию и подсказывать распознаванию имена участников. События никуда не отправляются; в папке данных хранится только то, к какому событию относится записанная встреча. Отключить — Системные настройки → «Конфиденциальность и безопасность» → «Календари».
 - RichMeet работает в песочнице App Store (App Sandbox): он видит только свою папку данных и те папки и файлы, которые вы сами выбрали.
 
 **Что хранится и где**
-- Записи встреч, расшифровки, конспекты и заметки — в папке данных RichMeet (контейнер приложения) или в папке, которую вы выбрали в настройках.
+- Записи встреч, расшифровки, конспекты, заметки и отчёты — в папке, которую вы выбрали перед первой записью (RichMeet предлагает «Документы» → RichMeet). Сменить её можно в настройках. Для MCP-сервера в общей папке группы приложений хранится копия текстов встреч, без звука.
 - Модели, индекс базы знаний и настройки — в контейнере приложения и в общей папке группы приложений RichMeet (~/Library/Group Containers) — её же читает MCP-сервер RichMeet.
 - Документы базы знаний остаются в своих папках; RichMeet только читает их (с вашего разрешения) и хранит текстовый индекс. Сканы распознаются системными средствами macOS (Vision) на устройстве.
 - Если вы включите экспериментальное разделение голосов и «Запоминать голоса», отпечатки голосов собеседников, которым вы дали имя, хранятся в папке данных RichMeet. Это биометрические данные: они не покидают Mac; удалить — Настройки → «Встречи» → «Забыть все голоса».
@@ -37,18 +37,18 @@
 
 # RichMeet Privacy Policy
 
-Latest version: https://glebdev-hub.github.io/richmeet/PRIVACY · Version of November 24, 2026 (for RichMeet from the Mac App Store)
+Latest version: https://glebdev-hub.github.io/richmeet/PRIVACY · Version of December 30, 2026 (for RichMeet from the Mac App Store)
 
 In short: everything you say and hear stays on your Mac. The developer collects no data.
 
 **What is processed and where**
 - Microphone and computer audio is recognized on device by macOS (SpeechAnalyzer).
 - Translation is done by Apple Translate (on device) or by the built-in language model (llama.cpp inside the app) running on this Mac.
-- Accurate transcription (Whisper), summaries, reports, answers to questions and knowledge-base search are all local.
+- Accurate transcription (GigaAM, Parakeet or Whisper models, depending on the language), summaries, reports, answers to questions and knowledge-base search are all local.
 - RichMeet runs in the App Store sandbox (App Sandbox): it can access only its own data folder and the folders and files you choose.
 
 **What is stored and where**
-- Meeting recordings, transcripts, summaries and notes — in RichMeet's data folder (the app container) or in a folder you chose in Settings.
+- Meeting recordings, transcripts, summaries, notes and reports — in the folder you chose before the first recording (RichMeet suggests Documents → RichMeet). You can change it in Settings. A copy of the meeting texts, without audio, is kept in the shared app-group folder for the MCP server.
 - Models, the knowledge-base index and settings — in the app container and in the shared RichMeet app-group folder (~/Library/Group Containers), which the RichMeet MCP server also reads.
 - Knowledge-base documents stay in their folders; RichMeet only reads them (with your permission) and keeps a text index. Scans are recognized on device by macOS (Vision).
 - If you turn on experimental speaker separation and “Remember speakers' voices”, voiceprints of speakers you named are stored in RichMeet's data folder. This is biometric data: it never leaves your Mac; delete it in Settings → “Meetings” → “Forget all voices”.
